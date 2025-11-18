@@ -1,0 +1,10 @@
+list = ["ali" , 7 , 7.09 , "false" , "hello"]
+print(list)
+list.append("world")
+print(list)
+list.reverse()
+print(list)
+list.remove(7)
+print(list)
+list.insert(2 , "python")
+print(list)

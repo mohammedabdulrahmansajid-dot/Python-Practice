@@ -1,0 +1,10 @@
+list = []
+l1 = int(input("Enter number 1: "))
+list.append(l1)
+l2 = int(input("Enter number 2: "))
+list.append(l2)
+l3 = int(input("Enter number 3: "))
+list.append(l3)
+l4 = int(input("Enter number 4: "))
+list.append(l4)
+print("The sum of the numbers is:" , sum(list))
